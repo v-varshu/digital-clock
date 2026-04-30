@@ -1,0 +1,106 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Body */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e1e2f, #3a3a5f);
+    color: white;
+    transition: 0.4s;
+}
+
+/* Container */
+.container {
+    text-align: center;
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    width: 320px;
+}
+
+/* Greeting */
+#greeting {
+    font-size: 22px;
+    margin-bottom: 10px;
+    opacity: 0.8;
+}
+
+/* Country Name */
+#countryName {
+    font-size: 20px;
+    margin-bottom: 5px;
+    opacity: 0.9;
+}
+
+/* Time */
+#time {
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* Date */
+#date {
+    margin-top: 10px;
+    font-size: 16px;
+    opacity: 0.7;
+}
+
+/* Dropdown */
+.dropdown {
+    margin-top: 15px;
+}
+
+select {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+    background: #ffffff;
+    color: #333;
+    transition: 0.3s;
+}
+
+select:hover {
+    transform: scale(1.05);
+}
+
+/* Buttons */
+.controls {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    background: #ff7a18;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* Dark Mode */
+.dark {
+    background: linear-gradient(135deg, #000000, #1a1a1a);
+    color: #f1f1f1;
+}

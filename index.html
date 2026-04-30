@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Digital Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Greeting -->
+        <h2 id="greeting">Good Morning</h2>
+
+        <!-- Selected Country Name -->
+        <h3 id="countryName">India</h3>
+
+        <!-- Time -->
+        <h1 id="time">00:00:00</h1>
+
+        <!-- Date -->
+        <p id="date">Loading date...</p>
+
+        <!-- Country Selector -->
+        <div class="dropdown">
+            <select id="countrySelect">
+                <option value="Asia/Kolkata">India</option>
+                <option value="America/New_York">USA</option>
+                <option value="Europe/London">UK</option>
+                <option value="Asia/Dubai">UAE</option>
+                <option value="Asia/Tokyo">Japan</option>
+            </select>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button id="formatToggle">12/24 Format</button>
+            <button id="themeToggle">Dark Mode</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
